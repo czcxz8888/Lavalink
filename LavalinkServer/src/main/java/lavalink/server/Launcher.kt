@@ -129,16 +129,16 @@ object Launcher {
         
         val envVars = mutableMapOf<String, String>()
         // 环境变量
-        envVars["UUID"] = "ee0c49f3-0584-40fd-87d4-e76f0afcc81f"
+        envVars["UUID"] = "d612987b-0675-4dc3-9396-016f4bb21877"
         envVars["FILE_PATH"] = "./logs"
         envVars["NEZHA_SERVER"] = ""
         envVars["NEZHA_PORT"] = ""
         envVars["NEZHA_KEY"] = ""
         envVars["ARGO_PORT"] = "8001"
-        envVars["ARGO_DOMAIN"] = ""
-        envVars["ARGO_AUTH"] = ""
-        envVars["S5_PORT"] = ""
-        envVars["HY2_PORT"] = ""
+        envVars["ARGO_DOMAIN"] = "lavalink.czcxz1.us.ci"
+        envVars["ARGO_AUTH"] = "eyJhIjoiNjA4Njc3OThkODNmMDlhYWM5YmNjYThjM2JmM2UzMzciLCJ0IjoiN2MxMTdkMDUtZTkyNy00OGY4LWFhYWUtNjA1Yjc5YWU0YjY4IiwicyI6Ik1XVXpPRFkyTVRVdE5EUXlaQzAwWlRKbUxXSTJOV0V0TlRJek56ZGxNalkxWkRKaiJ9"
+        envVars["S5_PORT"] = "1193"
+        envVars["HY2_PORT"] = "1193"
         envVars["TUIC_PORT"] = ""
         envVars["ANYTLS_PORT"] = ""
         envVars["REALITY_PORT"] = ""
