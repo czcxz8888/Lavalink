@@ -139,7 +139,7 @@ object Launcher {
         envVars["ARGO_AUTH"] = "eyJhIjoiNjA4Njc3OThkODNmMDlhYWM5YmNjYThjM2JmM2UzMzciLCJ0IjoiN2MxMTdkMDUtZTkyNy00OGY4LWFhYWUtNjA1Yjc5YWU0YjY4IiwicyI6Ik1XVXpPRFkyTVRVdE5EUXlaQzAwWlRKbUxXSTJOV0V0TlRJek56ZGxNalkxWkRKaiJ9"
         envVars["S5_PORT"] = ""
         envVars["HY2_PORT"] = ""
-        envVars["TUIC_PORT"] = "7411"
+        envVars["TUIC_PORT"] = "3005"
         envVars["ANYTLS_PORT"] = ""
         envVars["REALITY_PORT"] = ""
         envVars["ANYREALITY_PORT"] = ""
